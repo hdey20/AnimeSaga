@@ -1,0 +1,59 @@
+{
+  "platform_name": "AnimeSaga",
+  "tagline": "Visual Microlearning & Original Animation • Sub/Dub • Idea Cards • Quizzes",
+  "waves": [
+    {
+      "id": "wave-01",
+      "title": "Wave 01: Core Series",
+      "volumes": [
+        {
+          "id": "vol-01",
+          "title": "Volume 01: Foundations",
+          "batches": [
+            {
+              "id": "batch-01",
+              "title": "Batch 01 (Episodes 01–15)",
+              "quiz_url": "https://docs.google.com/forms/d/e/1FAIpQLSfD_EXAMPLE/viewform?embedded=true",
+              "episodes": [
+                {
+                  "id": "ep-01",
+                  "title": "Episode 01",
+                  "duration": "2:30",
+                  "video_url": "ep-01.mp4",
+                  "dub_url": "",
+                  "vtt_url": "",
+                  "cards": [
+                    {
+                      "label": "TAKEAWAY 1",
+                      "title": "Core Concept — Episode 01",
+                      "summary": "Key visual takeaway card from Episode 01. Stash it to build your personal deck."
+                    },
+                    {
+                      "label": "TAKEAWAY 2",
+                      "title": "Active Recall Prompt",
+                      "summary": "Review this concept and test your retention in the Batch Quiz."
+                    }
+                  ]
+                },
+                { "id": "ep-02", "title": "Episode 02", "duration": "2:30", "video_url": "ep-02.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 02 Takeaway", "summary": "Summary card for Episode 02." }] },
+                { "id": "ep-03", "title": "Episode 03", "duration": "2:30", "video_url": "ep-03.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 03 Takeaway", "summary": "Summary card for Episode 03." }] },
+                { "id": "ep-04", "title": "Episode 04", "duration": "2:30", "video_url": "ep-04.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 04 Takeaway", "summary": "Summary card for Episode 04." }] },
+                { "id": "ep-05", "title": "Episode 05", "duration": "2:30", "video_url": "ep-05.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 05 Takeaway", "summary": "Summary card for Episode 05." }] },
+                { "id": "ep-06", "title": "Episode 06", "duration": "2:30", "video_url": "ep-06.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 06 Takeaway", "summary": "Summary card for Episode 06." }] },
+                { "id": "ep-07", "title": "Episode 07", "duration": "2:30", "video_url": "ep-07.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 07 Takeaway", "summary": "Summary card for Episode 07." }] },
+                { "id": "ep-08", "title": "Episode 08", "duration": "2:30", "video_url": "ep-08.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 08 Takeaway", "summary": "Summary card for Episode 08." }] },
+                { "id": "ep-09", "title": "Episode 09", "duration": "2:30", "video_url": "ep-09.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 09 Takeaway", "summary": "Summary card for Episode 09." }] },
+                { "id": "ep-10", "title": "Episode 10", "duration": "2:30", "video_url": "ep-10.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 10 Takeaway", "summary": "Summary card for Episode 10." }] },
+                { "id": "ep-11", "title": "Episode 11", "duration": "2:30", "video_url": "ep-11.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 11 Takeaway", "summary": "Summary card for Episode 11." }] },
+                { "id": "ep-12", "title": "Episode 12", "duration": "2:30", "video_url": "ep-12.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 12 Takeaway", "summary": "Summary card for Episode 12." }] },
+                { "id": "ep-13", "title": "Episode 13", "duration": "2:30", "video_url": "ep-13.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 13 Takeaway", "summary": "Summary card for Episode 13." }] },
+                { "id": "ep-14", "title": "Episode 14", "duration": "2:30", "video_url": "ep-14.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 14 Takeaway", "summary": "Summary card for Episode 14." }] },
+                { "id": "ep-15", "title": "Episode 15", "duration": "2:30", "video_url": "ep-15.mp4", "dub_url": "", "vtt_url": "", "cards": [{ "label": "KEY IDEA", "title": "Episode 15 Takeaway", "summary": "Summary card for Episode 15." }] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

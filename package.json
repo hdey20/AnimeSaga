@@ -1,0 +1,8 @@
+{
+  "name": "animesaga-ott",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist && cp index.html catalog.json dist/ && cp -r *.mp4 dist/ 2>/dev/null || true"
+  }
+}
